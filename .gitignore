@@ -1,0 +1,6 @@
+.env
+.venv/
+vector_db/
+preprocessed_db/
+\!Refrence/
+__pycache__/
